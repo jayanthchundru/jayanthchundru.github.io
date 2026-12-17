@@ -97,9 +97,16 @@ export const contactLinks = [
 
 export const experience = [
 	{
+		name: "CincyNLP",
+		title: "Graduate Researcher",
+		date: "Aug 2024 – Present",
+		image: "images/logos/CincyNLP.png",
+		url: "https://jiangtianyu.com/lab/",
+	},
+	{
 		name: "CanyonCode",
 		title: "ML Intern",
-		date: "Sep 2026 – Present",
+		date: "Sep 2026 – Dec 2026",
 		image: "images/logos/canyoncode-light.svg",
 		darkImage: "images/logos/canyoncode.svg",
 		url: "https://canyoncode.ai/",
@@ -123,17 +130,10 @@ export const experience = [
 			},
 			{ type: "text", value: ")" },
 		],
-		date: "May 2025 – Present",
+		date: "May 2025 – Dec 2026",
 		image: "images/logos/innovationhub.png",
 		darkImage: "images/logos/innovationhub.D.png",
 		url: "https://us.pg.com/",
-	},
-	{
-		name: "CincyNLP",
-		title: "Graduate Researcher",
-		date: "Aug 2024 – Present",
-		image: "images/logos/CincyNLP.png",
-		url: "https://jiangtianyu.com/lab/",
 	},
 	{
 		name: "CommScope",
@@ -298,7 +298,7 @@ export const publications = [
 		title: "CulturalRiddles: A Multicultural Benchmark of Riddles",
 		url: "https://arxiv.org/pdf/2610.29968",
 		authors: "Cohere Community",
-		venue: "Multilingual Representation Learning Workshop - EMNLP 2026",
+		venue: "Preprint · MRL Workshop @ EMNLP 2026 (Extended Abstract)",
 		links: [
 			{ label: "[paper]", href: "https://arxiv.org/pdf/2610.29968" },
 			{ label: "[code]", href: "https://github.com/Cohere-Labs-Community/CulturalRiddles" },
